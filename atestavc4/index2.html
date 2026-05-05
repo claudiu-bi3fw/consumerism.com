@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+<title>Consumerismul și iluzia fericirii</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+<header>
+    <h1>Consumerismul și iluzia fericirii</h1>
+    <p>Analiză asupra societății de consum și efectele asupra individului</p>
+</header>
+
+<nav>
+    <button class="nav-btn active" data-section="intro">Introducere</button>
+    <button class="nav-btn" data-section="evolutie">Evoluție</button>
+    <button class="nav-btn" data-section="statistici">Statistici globale</button>
+    <button class="nav-btn" data-section="mediu">Impact mediu</button>
+    <button class="nav-btn" data-section="fastfashion">Shein &amp; Temu</button>
+    <button class="nav-btn" data-section="oameni">Impact oameni</button>
+    <button class="nav-btn" data-section="psihologie">Psihologie</button>
+    <button class="nav-btn" data-section="solutii">Soluții</button>
+    <button class="nav-btn" data-section="chestionar">Chestionar</button>
+    <button class="nav-btn" data-section="statsChestionar">Statistici</button>
+    <button class="nav-btn" data-section="concluzie">Concluzie</button>
+</nav>
+
+<!-- CONTAINER SUB-PAGINI -->
+<div id="subpage-container" class="section subpage-section"></div>
+<div id="intro" class="section active">
+    <h2>Introducere</h2>
+    <p>Consumerismul reprezintă orientarea excesivă a societății către achiziționarea continuă de bunuri și servicii, adesea mult dincolo de nevoile reale. Nu este vorba doar despre a cumpăra — ci despre un sistem de valori în care posesia de obiecte definește identitatea, statutul social și fericirea personală.</p>
+    <p>Termenul a apărut ca atare în secolul XX, dar fenomenul are rădăcini mai vechi. Sociologul american <strong>Thorstein Veblen</strong> descria în 1899 „consumul ostentativ" (<em>conspicuous consumption</em>) — practica de a cumpăra și afișa bunuri nu pentru utilitatea lor, ci pentru a semnala succesul social.</p>
+    <p>Paradoxul central al consumerismului este că, deși promite fericire, nu o livrează pe termen lung. Psihologia modernă arată că emoția pozitivă după o achiziție dispare rapid — un fenomen cunoscut drept <strong>adaptare hedonică</strong> — lăsând în urmă același gol care a generat dorința inițială de a cumpăra.</p>
+    <div class="card" style="cursor:default"> <strong>Consum = identitate socială și statut</strong> — ce cumperi definește cine ești în societatea contemporană</div>
+    <div class="card" style="cursor:default"> <strong>Publicitatea personalizată</strong> — algoritmii rețelelor sociale amplifică artificial dorința de a cumpăra</div>
+    <div class="card" style="cursor:default"> <strong>Adaptarea hedonică</strong> — satisfacția unui obiect nou durează puțin; urmează imediat dorința pentru altceva nou</div>
+</div>
+
+<!-- EVOLUTIE -->
+<div id="evolutie" class="section">
+    <h2>Evoluția societății de consum</h2>
+    <p>Înțelegerea consumerismului modern necesită o privire istorică. Fiecare epocă a adăugat mecanisme noi de stimulare a consumului.</p>
+
+    <div class="card expandable-card">
+        <div class="card-header">Revoluția Industrială (sec. XVIII–XIX) — nașterea producției în masă <span class="card-toggle">▼</span></div>
+        <div class="card-content">
+            <div class="caz-real">Fabricile produceau mai mult decât putea absorbi piața. Producătorii au inventat două soluții: <strong>uzura planificată</strong> (produse proiectate să se strice repede) și <strong>publicitatea de masă</strong>. Thorstein Veblen publică în 1899 <em>The Theory of the Leisure Class</em>, documentând pentru prima dată cum cumpărăturile devin un semnal de statut, nu o nevoie funcțională.</div>
+        </div>
+    </div>
+
+    <div class="card expandable-card">
+        <div class="card-header">Secolul XX — creditul de consum și cultura „cumpără acum" <span class="card-toggle">▼</span></div>
+        <div class="card-content">
+            <div class="caz-real">Anii '50–'60 aduc <strong>creditul de consum</strong>, magazinele universale și televiziunea comercială. Pentru prima dată în istorie, clasa de mijloc poate cumpăra obiecte fără să dețină banii. Publicistul Victor Lebow scria în 1955: <em>„Economia noastră uriașă cere să facem din consum stilul nostru de viață... să transformăm cumpărarea și utilizarea de bunuri în ritualuri."</em> — o viziune care, din propunere, a devenit realitate.</div>
+        </div>
+    </div>
+
+    <div class="card expandable-card">
+        <div class="card-header">Anii 2000–2010 — e-commerce și consumul la un click distanță <span class="card-toggle">▼</span></div>
+        <div class="card-content">
+            <div class="caz-real">Amazon, eBay și retailul online elimină fricțiunea fizică a cumpărătului. <strong>One-click purchasing</strong>, livrarea în 24 de ore și returnările gratuite reduc la minimum barierele psihologice din calea achiziției impulsive. Conform <em>David Suzuki Foundation</em> (2023), consumul de îmbrăcăminte a crescut cu <strong>400%</strong> în ultimii 20 de ani, ajungând la circa 80 de miliarde de articole vândute anual.</div>
+        </div>
+    </div>
+
+    <div class="card expandable-card">
+        <div class="card-header">2010–prezent — rețelele sociale și ultra-fast fashion <span class="card-toggle">▼</span></div>
+        <div class="card-content">
+            <div class="caz-real">Instagram, TikTok și influencerii transformă consumul într-un spectacol social. Apar platforme ca <strong>Shein</strong> (fondată 2012) și <strong>Temu</strong> (fondată 2022), care lansează mii de produse noi zilnic la prețuri extrem de scăzute, alimentate de algoritmi AI care anticipează tendințele în timp real. Modelul „ultra-fast fashion" a depășit ca viteză chiar și H&M sau Zara — considerate cândva simbolul fast fashion-ului.</div>
+        </div>
+    </div>
+</div>
+
+<!-- STATISTICI GLOBALE -->
+<div id="statistici" class="section">
+    <h2>Statistici globale despre consumerism</h2>
+    <div class="stat-grid">
+        <div class="stat-card"><div class="stat-number">97 mil. tone</div><div>deșeuri textile generate în 2023 (UNEP)</div></div>
+        <div class="stat-card"><div class="stat-number">+400%</div><div>creștere consum îmbrăcăminte (ultimii 20 ani)</div></div>
+        <div class="stat-card"><div class="stat-number">10%</div><div>din emisiile globale CO₂ provin din industria modei</div></div>
+        <div class="stat-card"><div class="stat-number">80 mld.</div><div>articole de îmbrăcăminte vândute anual în lume</div></div>
+    </div>
+    <p>Un concept esențial pentru înțelegerea relației dintre consum și fericire este <strong>Paradoxul Easterlin</strong>, formulat de economistul Richard Easterlin în 1974: deși în interiorul unei țări oamenii mai bogați se declară mai fericiți, la nivel de societate creșterea venitului mediu pe termen lung nu produce o creștere corespunzătoare a fericirii. Mecanismul explicativ este <strong>adaptarea hedonică</strong> — aspirațiile cresc odată cu veniturile, plasând oamenii pe un „alergător hedonic" (<em>hedonic treadmill</em>) fără un punct de sosire real.</p>
+    <p>Totodată, studiile arată că <strong>70% din deciziile de cumpărare sunt conduse de emoție</strong>, nu de logică (Talent Resources, 2025), iar <strong>81% dintre consumatori</strong> au cumpărat produse pe baza postărilor prietenilor pe rețelele sociale.</p>
+</div>
+
+<!-- MEDIU -->
+<div id="mediu" class="section">
+    <h2>Impactul asupra mediului</h2>
+    <p>Consumerismul accelerat exercită o presiune enormă asupra ecosistemelor planetare. Consecințele sunt vizibile la nivel global și afectează în mod disproporționat țările în curs de dezvoltare.</p>
+
+    <div class="card expandable-card" data-subpage="defrisari">
+        <div class="card-header">Defrișări masive pentru materii prime <span class="card-toggle">→</span></div>
+        <div class="card-content">
+            <img class="card-img"
+                 src="amazon.png"
+                 alt="Defrișări">
+            <div class="img-source">Sursa imagine:Shutterstock.com</div>
+            <div class="caz-real"><strong>Date verificate:</strong> Conform <em>Global Forest Watch</em>, în 2022 au fost defrișați peste <strong>10.000 km²</strong> din pădurea amazoniană — echivalentul orașului București înmulțit de sute de ori — pentru culturi de soia și creșterea vitelor destinate în mare parte industriei fast food și modei. Industria modei este al doilea mare consumator de apă din lume, cu milioane de litri necesari pentru o singură pereche de jeans (aprox. 7.500 litri pentru bumbacul dintr-un singur articol, conform UNEP).</div>
+        </div>
+    </div>
+
+    <div class="card expandable-card" data-subpage="poluare">
+        <div class="card-header">Poluarea apelor și oceanelor cu microplastice <span class="card-toggle">→</span></div>
+        <div class="card-content">
+            <img class="card-img"
+                 src="pacific.png"
+                 onerror="this.src='https://placehold.co/800x220/3f6b57/ffffff?text=Poluare+—+imagine+indisponibilă'"
+                 alt="Poluare ocean">
+            <div class="img-source">Sursa imagine: keepknoxvillebeautiful.org/</div>
+            <div class="caz-real"><strong>Date verificate:</strong> <em>Great Pacific Garbage Patch</em> — insula de deșeuri din Pacific — acoperă peste <strong>1,6 milioane km²</strong>, de trei ori suprafața Franței. Hainele din poliester, materialul preferat al fast fashion-ului (inclusiv 76% din producția Shein), eliberează microplastice la fiecare spălare, poluând rezervele de apă. Aceste microplastice intră în lanțul trofic și au fost găsite în sângele uman. Greenpeace a detectat substanțe chimice periculoase (ftalați, PFAS) în produsele Shein, unele de <strong>229 de ori peste limita legală</strong> admisă în UE.</div>
+        </div>
+    </div>
+
+    <div class="card expandable-card" data-subpage="co2">
+        <div class="card-header">Emisii ridicate de CO₂ din transport și producție <span class="card-toggle">→</span></div>
+        <div class="card-content">
+            <img class="card-img"
+                 src="poluare1.png"
+                 onerror="this.src='https://placehold.co/800x220/3f6b57/ffffff?text=Emisii+CO₂+—+imagine+indisponibilă'"
+                 alt="Emisii CO2">
+            <div class="img-source">Sursa imagine: Wikimedia Commons</div>
+            <div class="caz-real"><strong>Date verificate:</strong> Industria modei generează aproximativ <strong>10% din emisiile globale de CO₂</strong> — mai mult decât totalul zborurilor internaționale și al transportului maritim la un loc (UNEP). Transportul aerian al coletelor individuale, practicat pe scară largă de Temu și Shein, este de <strong>50 de ori mai poluant per kg</strong> decât transportul maritim. O singură comandă de 1 kg expediată aerian din China produce aprox. 4,75 kg CO₂ — echivalentul a 10 ore de streaming video sau 22 km conduși cu mașina pe benzină.</div>
+        </div>
+    </div>
+
+    <div class="card expandable-card" data-subpage="deseuri">
+        <div class="card-header">Deșeuri textile — criza din Ghana și Chile <span class="card-toggle">→</span></div>
+        <div class="card-content">
+            <img class="card-img"
+                 src="atacama.png
+                 onerror="this.src='https://placehold.co/800x220/3f6b57/ffffff?text=Deșeuri+—+imagine+indisponibilă'"
+                 alt="Deșeuri textile">
+            <div class="img-source">Sursa imagine: National Geographic</div>
+            <div class="caz-real"><strong>Date verificate:</strong> Piața Kantamanto din Accra (Ghana) primește săptămânal peste <strong>15 milioane de articole second-hand</strong> din Europa și SUA — o mare parte haine fast fashion purtate de 1–2 ori. Conform unui raport Greenpeace (2024), 40% ajung direct la groapa de gunoi sau sunt arse. În deșertul Atacama din Chile, munți de haine importate ieftine au format un peisaj apocaliptic vizibil din satelit. Conform <em>Earth.org</em>, din cele 100 de miliarde de articole produse anual, peste <strong>101 milioane</strong> ajung la groapa de gunoi.</div>
+        </div>
+    </div>
+</div>
+
+<!-- SHEIN & TEMU -->
+<div id="fastfashion" class="section">
+    <h2>Studiu de caz: Shein &amp; Temu — ultra-fast fashion</h2>
+    <p>Shein și Temu reprezintă apogeul consumerismului digital: prețuri extrem de scăzute, volume uriașe și o viteză de producție fără precedent. Modelul lor de business ridică întrebări serioase despre sustenabilitate, condiții de muncă și sănătatea consumatorilor.</p>
+
+    <div class="card expandable-card">
+        <div class="card-header">Modelul de business — cum funcționează? <span class="card-toggle">▼</span></div>
+        <div class="card-content">
+            <div class="caz-real">
+                <strong>Shein</strong> (fondată în China în 2012) folosește algoritmi AI pentru a monitoriza tendințele în timp real și a lansa <strong>2.000–10.000 de modele noi zilnic</strong>, cu un preț mediu de ~10 USD per articol. Colaborează cu peste 7.000 de fabrici din China. Conform <em>Yale Climate Connections</em> (2024), un design nou poate deveni produs finit în <strong>doar 10 zile</strong>. La un moment dat, platforma oferă spre vânzare <strong>600.000 de articole</strong> simultan. <strong>44% dintre tinerii din Generația Z</strong> din SUA cumpără cel puțin un articol Shein lunar.<br><br>
+                <strong>Temu</strong> (fondată în 2022 de PDD Holdings) a depășit 82 de milioane de utilizatori activi în SUA în mai puțin de 2 ani și a atins un volum de 70,8 miliarde USD în 2024, o creștere de <strong>293%</strong> față de 2023. Sloganul „Cumpără ca un miliardar" reflectă filosofia: prețuri atât de mici încât cumpăratul impulsiv devine aproape reflex.
+            </div>
+        </div>
+    </div>
+
+    <div class="card expandable-card">
+        <div class="card-header">Impactul de mediu — cifre concrete <span class="card-toggle">▼</span></div>
+        <div class="card-content">
+            <img class="card-img"
+                 src="sheinp.png"
+                 onerror="this.src='https://placehold.co/800x220/c45a4a/ffffff?text=Shein+impact+mediu+—+imagine+indisponibilă'"
+                 alt="Impact mediu Shein">
+                 <div class="img-source">Sursa imagine:  Greenpeace.com</div>
+            <div class="caz-real">
+                Conform propriului <em>Raport de sustenabilitate Shein 2024</em>, compania a emis <strong>26,2 milioane de tone CO₂</strong> în 2024 — o creștere de <strong>23,1%</strong> față de 2023, deși și-a asumat public reducerea emisiilor. Transportul aerian al coletelor a generat singur <strong>8,5 milioane tone CO₂</strong> — echivalentul consumului anual de energie al 1,1 milioane de gospodării.<br><br>
+                Organizația de mediu <em>Stand.earth</em> a clasat Shein drept <strong>cel mai poluant retailer de modă</strong> din lume în 2024, cu emisii de <strong>3 ori mai mari</strong> decât Inditex (grupul Zara). Poliesterul reprezintă <strong>76% din materialele</strong> folosite de Shein, iar doar 6% din acesta este reciclat.<br><br>
+                <em>Surse: Earth.org, Yale Climate Connections, Shein Sustainability Report 2024, Stand.earth</em>
+            </div>
+        </div>
+    </div>
+
+    <div class="card expandable-card">
+        <div class="card-header">Substanțe toxice și sănătatea consumatorilor <span class="card-toggle">▼</span></div>
+        <div class="card-content">
+            <div class="caz-real">
+                O investigație <strong>Greenpeace Germania (2024)</strong> a testat 144 de produse Shein, Temu și AliExpress. Rezultatele au arătat niveluri ridicate de substanțe toxice: o pereche de pantofi Shein conținea ftalați la un nivel de <strong>229 ori peste limita legală</strong> admisă în UE. Ftalații sunt plasticizatori asociați cu tulburări hormonale, cancer și probleme de reproducere. Substanțele chimice PFAS („forever chemicals"), detectate și ele în produse, nu se descompun în mediu și intră în lanțul alimentar.<br><br>
+                Aceste substanțe ajung în organism prin contact cu pielea, transpirație, inhalarea fibrelor și prin spălarea hainelor — poluând apa menajeră.<br><br>
+                <em>Surse: Greenpeace International, 2024</em>
+            </div>
+        </div>
+    </div>
+
+    <div class="card expandable-card">
+        <div class="card-header">Condițiile de muncă ale angajaților <span class="card-toggle">▼</span></div>
+        <div class="card-content">
+            <div class="caz-real">
+                O investigație jurnalistică citată de <em>Yale Climate Connections</em> (2024) a dezvăluit că muncitorii din fabricile furnizorilor Shein lucrează în mod regulat <strong>75 de ore pe săptămână</strong> — cu 35 de ore peste limita legală —, în ciuda promisiunilor publice ale companiei de a îmbunătăți condițiile. Auditurile proprii Shein din 2024 arată că <strong>71% dintre cei 3.000 de furnizori</strong> auditați au primit calificativul C sau mai mic pe o scală de la A la E.<br><br>
+                Prețurile extrem de mici de pe Shein și Temu nu reflectă eficiență reală — ci externalizează costul real asupra muncitorilor prost plătiți și asupra mediului înconjurător.<br><br>
+                <em>Surse: Yale Climate Connections, Shein Sustainability Report 2024</em>
+            </div>
+        </div>
+    </div>
+
+    <div class="card expandable-card">
+        <div class="card-header">Reacția autorităților — Franța interzice publicitatea <span class="card-toggle">▼</span></div>
+        <div class="card-content">
+            <div class="caz-real">
+                În 2024, <strong>Senatul Franței</strong> a adoptat o legislație care interzice publicitatea pentru brandurile de ultra-fast fashion care nu respectă standardele de mediu și impune o taxă de <strong>5 EUR per articol</strong> (crescând la 10 EUR până în 2030). Legea vizează explicit Shein și Temu și introduce un sistem de <em>eco-score</em> pentru transparentizarea impactului de mediu al produselor textile.<br><br>
+                Este prima lege de acest tip din lume și a declanșat dezbateri similare în Germania, Olanda și la nivelul Parlamentului European.<br><br>
+                <em>Surse: CarbonCredits.com, 2025</em>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- OAMENI -->
+<div id="oameni" class="section">
+    <h2>Impactul asupra oamenilor</h2>
+    <p>Dincolo de mediu, consumerismul generează consecințe psihologice și financiare profunde la nivel individual. Fericirea promisă prin cumpărături rămâne de cele mai multe ori o iluzie.</p>
+
+    <div class="card expandable-card" data-subpage="datorii">
+        <div class="card-header">Datorii și stres financiar cronic <span class="card-toggle">→</span></div>
+        <div class="card-content">
+            <img class="card-img"
+                 src="stress.png"
+                 onerror="this.src='https://placehold.co/800x220/3f6b57/ffffff?text=Stres+financiar+—+imagine+indisponibilă'"
+                 alt="Stres financiar">
+            <div class="img-source">Sursa imagine: Pexels.com</div>
+            <div class="caz-real"><strong>Date verificate:</strong> Conform <em>Money Charity UK</em> (2024), datoria medie pe gospodărie în Marea Britanie (excluzând creditele imobiliare) depășește <strong>15.400 lire sterline</strong>. Facilități ca „Cumpără acum, plătește mai târziu" (BNPL — Buy Now Pay Later), folosite frecvent pe Shein și Temu, sunt asociate cu comportamente de cumpărare impulsivă și supraîndatorare, în special în rândul tinerilor sub 35 de ani. Stresul financiar este una dintre principalele cauze ale anxietății și depresiei în rândul adulților tineri, conform <em>American Psychological Association</em>.</div>
+        </div>
+    </div>
+
+    <div class="card expandable-card" data-subpage="oniomanie">
+        <div class="card-header">Oniomanie — dependența de cumpărături <span class="card-toggle">→</span></div>
+        <div class="card-content">
+            <img class="card-img"
+                 src="oniomanie.png"
+                 onerror="this.src='https://placehold.co/800x220/3f6b57/ffffff?text=Oniomanie+—+imagine+indisponibilă'"
+                 alt="Oniomanie">
+            <div class="img-source">Sursa imagine: Pexels.com</div>
+            <div class="caz-real"><strong>Ce este oniomănia:</strong> Termenul provine din greacă (<em>onios</em> = de vânzare, <em>mania</em> = nebunie) și descrie o tulburare comportamentală recunoscută clinic, caracterizată prin cumpărături compulsive și irezistibile, urmate de sentimente de rușine sau vină. Nu este un simplu „moft" — ci un mecanism psihologic similar dependenței de substanțe. Cercetările publicate în <em>Frontiers in Psychology</em> (2022) arată că materialismul și expunerea intensă la conținut de social media cresc semnificativ riscul cumpărăturilor compulsive și impulsive.</div>
+        </div>
+    </div>
+
+    <div class="card expandable-card" data-subpage="comparatie">
+        <div class="card-header">Comparație socială și anxietate generată de rețelele sociale <span class="card-toggle">→</span></div>
+        <div class="card-content">
+            <img class="card-img"
+                 src="fomo.png"
+                 onerror="this.src='https://placehold.co/800x220/3f6b57/ffffff?text=Social+media+—+imagine+indisponibilă'"
+                 alt="Social media și anxietate">
+            <div class="img-source">Sursa imagine: Pexels.com</div>
+            <div class="caz-real"><strong>Date verificate:</strong> Un studiu publicat în <em>PLOS ONE</em> (2025, Bartosiak et al., Ohio State University) pe 863 de adulți între 18–40 de ani a analizat relația dintre urmărirea influencerilor, FOMO și bunăstarea psihologică. Rezultatele confirmă că FOMO (<em>Fear of Missing Out</em>) mediază negativ impactul consumului de conținut de influenceri asupra sănătății mintale. Un alt studiu (<em>Heliyon</em>, 2024) a demonstrat că expunerea la influenceri pe social media crește semnificativ consumul ostentativ prin mecanisme de comparație socială și materialism indus.</div>
+        </div>
+    </div>
+
+    <div class="card expandable-card" data-subpage="muncitori">
+        <div class="card-header">Muncitorii invizibili din spatele prețurilor mici <span class="card-toggle">→</span></div>
+        <div class="card-content">
+            <img class="card-img"
+                 src="sheinw.png"
+                 onerror="this.src='https://placehold.co/800x220/3f6b57/ffffff?text=Condiții+muncă+—+imagine+indisponibilă'"
+                 alt="Condiții de muncă în fabrici">
+            <div class="img-source">Sursa imagine: Pexels.com</div>
+            <div class="caz-real"><strong>Realitate documentată:</strong> Prețul unui tricou de 3 USD de pe Shein nu reflectă costul real de producție — reflectă costul muncii extrem de ieftine. Investigații jurnalistice independente au documentat salarii sub nivelul minim, ore suplimentare neplătite și condiții precare în fabricile din China și Bangladesh care produc pentru brandurile de ultra-fast fashion. Consumatorii din Europa și America primesc haine ieftine, în timp ce muncitoarele (majoritar femei) din țările producătoare suportă costul real.</div>
+        </div>
+    </div>
+</div>
+
+<!-- PSIHOLOGIE -->
+<div id="psihologie" class="section">
+    <h2>Psihologia consumului — de ce cumpărăm mai mult decât avem nevoie?</h2>
+    <p>Înțelegerea mecanismelor psihologice din spatele consumerismului este esențială. Nu suntem victime pasive — dar suntem expuși unor sisteme sofisticate de manipulare a comportamentului.</p>
+
+    <div class="card expandable-card">
+        <div class="card-header">Dopamina și „rush-ul" cumpărăturilor <span class="card-toggle">▼</span></div>
+        <div class="card-content">
+            <div class="caz-real">
+                <strong>Dopamina</strong> este un neurotransmițător asociat cu anticiparea recompensei, nu cu recompensa în sine. Creierul eliberează dopamină <em>înainte</em> de a cumpăra — în momentul în care răsfoiești produse, adaugi în coș sau aștepți un colet. Aceasta explică de ce satisfacția reală după achiziție este adesea mai mică decât cea anticipată.<br><br>
+                Platformele de e-commerce și social media sunt proiectate deliberat pentru a exploata acest mecanism: notificările de oferte limitate, flash sales, bara de „livrare gratuită de la X lei" și animațiile de tip confetti la finalizarea comenzii sunt tehnici de design comportamental (<em>dark patterns</em>) care activează sistemul dopaminergic.<br><br>
+                Conform cercetărilor publicate în <em>Sage Journals</em> (2025, Dang et al.), dopamina eliberată la cumpărăturile impulsive <strong>întărește comportamentul</strong>, creând un ciclu similar dependenței: cumperi, te simți bine scurt timp, satisfacția dispare, cumperi din nou.
+            </div>
+        </div>
+    </div>
+
+    <div class="card expandable-card">
+        <div class="card-header">Adaptarea hedonică — „treadmill-ul hedonic" <span class="card-toggle">▼</span></div>
+        <div class="card-content">
+            <div class="caz-real">
+                <strong>Adaptarea hedonică</strong> (sau „treadmill-ul hedonic") este fenomenul prin care oamenii revin rapid la un nivel de bază al fericirii, indiferent de evenimentele pozitive sau negative. Aplicat consumului: oricât de mult ți-ai dorit un produs nou, după 2–4 săptămâni devine „normal" și nu mai produce satisfacție. Urmează dorința pentru altceva.<br><br>
+                Economistul <strong>Richard Easterlin</strong> a formulat în 1974 <em>Paradoxul Easterlin</em>: deși la un moment dat cei mai bogați oameni dintr-o țară sunt mai fericiți, creșterea veniturilor <em>per ansamblu</em> nu produce fericire mai mare pe termen lung — aspirațiile cresc odată cu veniturile, menținând același decalaj subiectiv.<br><br>
+                Studii recente (Paul & Guilbert, 2013, Australia) au confirmat că în perioade de creștere economică reală, fericirea a rămas constantă sau a scăzut ușor, tocmai din cauza comparației sociale și a adaptării hedonice.
+            </div>
+        </div>
+    </div>
+
+    <div class="card expandable-card">
+        <div class="card-header">Dark patterns — tehnici de manipulare în design-ul platformelor <span class="card-toggle">▼</span></div>
+        <div class="card-content">
+            <div class="caz-real">
+                <strong>Dark patterns</strong> sunt tehnici de design de interfață care manipulează utilizatorul să ia decizii pe care nu le-ar lua în mod normal. Exemple concrete:
+                <br><br>
+                • <strong>Urgența falsă</strong> — „Mai sunt doar 3 în stoc!" sau „Oferta expiră în 00:07:23" (adesea resetate automat)
+                <br>• <strong>Prețul barat</strong> — prețul „original" este artificial umflat pentru a face reducerea să pară mai mare
+                <br>• <strong>Livrare gratuită prag</strong> — „Adaugă 12 lei pentru livrare gratuită" te face să adaugi produse de care nu ai nevoie
+                <br>• <strong>Personalizarea prin algoritm</strong> — Shein și Temu folosesc AI pentru a afișa exact produsele la care ești cel mai vulnerabil, pe baza istoricului de navigare
+                <br>• <strong>„Influencer hauls"</strong> pe TikTok — videoclipurile cu zeci de produse cumpărate dintr-o singură sesiune normalizează cumpăratul în exces
+            </div>
+        </div>
+    </div>
+
+    <div class="card expandable-card">
+        <div class="card-header">Ce produce fericire reală — alternativa bazată pe cercetare <span class="card-toggle">▼</span></div>
+        <div class="card-content">
+            <div class="caz-real">
+                Psihologia pozitivă, în frunte cu cercetările lui <strong>Martin Seligman</strong> (modelul PERMA) și <strong>Sonja Lyubomirsky</strong>, arată că fericirea autentică și durabilă provine din:<br><br>
+                • <strong>Relații sociale</strong> de calitate (cel mai puternic predictor al fericirii, conform Harvard Study of Adult Development — cel mai lung studiu longitudinal din lume, 80+ ani)
+                <br>• <strong>Activități cu scop</strong> — muncă sau hobby-uri cu sens personal
+                <br>• <strong>Experiențe, nu obiecte</strong> — vacanțele și amintirile produc satisfacție mai durabilă decât cumpărăturile (Van Boven & Gilovich, 2003)
+                <br>• <strong>Mișcare fizică</strong> — exercițiul fizic are efecte similare antidepresivelor pe termen mediu (Harvard Medical School)
+                <br>• <strong>Recunoștința</strong> — practicarea recunoștinței zilnice este unul dintre cei mai eficienți predictori ai bunăstării subiective
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- SOLUȚII -->
+<div id="solutii" class="section">
+    <h2>Soluții pentru un consum responsabil</h2>
+    <p>Schimbarea nu este imposibilă — dar necesită conștientizare, educație și alegeri deliberate. Fiecare decizie de cumpărare este un vot pentru un anumit model economic.</p>
+
+    <div class="card expandable-card">
+        <div class="card-header">Minimalism conștient — regula „30 de purtări" <span class="card-toggle">▼</span></div>
+        <div class="card-content">
+            <img class="card-img"
+                 src="minimalism.png"
+                 onerror="this.src='https://placehold.co/800x220/3f6b57/ffffff?text=Minimalism+—+imagine+indisponibilă'"
+                 alt="Cameră minimalistă">
+            <div class="img-source">Sursa imagine: Pexels.com</div>
+            <div class="caz-real"><strong>Cum aplici:</strong> Înainte de orice cumpărare, întreabă-te: „Voi purta/folosi asta de cel puțin 30 de ori?". Regula <strong>30 de zile</strong>: adaugă produsul în wishlist și așteaptă o lună — dacă îl mai vrei, cumpără-l; dacă nu, dorința a fost trecătoare. Creatoarea de conținut <em>Cladwell</em> estimează că purtăm în mod regulat doar <strong>20% din garderoba</strong> pe care o deținem.</div>
+        </div>
+    </div>
+
+    <div class="card expandable-card">
+        <div class="card-header">Economia circulară — repară, reutilizează, reciclează <span class="card-toggle">▼</span></div>
+        <div class="card-content">
+            <img class="card-img"
+                 src="garage.png"
+                 onerror="this.src='https://placehold.co/800x220/3f6b57/ffffff?text=Economie+circulară+—+imagine+indisponibilă'"
+                 alt="Second hand">
+            <div class="img-source">Sursa imagine: Pexels.com</div>
+            <div class="caz-real"><strong>Cum aplici:</strong> Participă la garage sale-uri (vânzări de tip „curte” sau târguri locale) unde oamenii își vând obiectele pe care nu le mai folosesc. Poți găsi lucruri utile la prețuri mici și, în același timp, îți poți vinde propriile obiecte în loc să le arunci. Organizează chiar tu un astfel de eveniment cu prietenii sau familia. Este o metodă simplă de a reduce risipa și de a prelungi viața produselor. </div>
+       </div>
+    </div>
+
+    <div class="card expandable-card">
+        <div class="card-header">Detox digital și protecție față de publicitatea targetată <span class="card-toggle">▼</span></div>
+        <div class="card-content">
+            <img class="card-img"
+                 src="detox.png"
+                 onerror="this.src='https://placehold.co/800x220/3f6b57/ffffff?text=Detox+digital+—+imagine+indisponibilă'"
+                 alt="Detox digital">
+            <div class="img-source">Sursa imagine: Pexels.com</div>
+            <div class="caz-real"><strong>Cum aplici:</strong> Instalează <strong>uBlock Origin</strong> (blocant de reclame, gratuit). Dezactivează istoricul de navigare și cookies de tracking. Dezinstaleazaă aplicațiile Shein, Temu sau Aliexpress de pe telefon — fricțiunea suplimentară reduce semnificativ cumpărăturile impulsive. Programează o <strong>„zi fără scroll"</strong> săptămânală. Un experiment citat de <em>Talent Resources</em> (2025) a arătat că persoanele care au abandonat Facebook o săptămână au raportat scăderi semnificative ale stresului.</div>
+        </div>
+    </div>
+
+    <div class="card expandable-card">
+        <div class="card-header">Educație financiară — regula 50/30/20 <span class="card-toggle">▼</span></div>
+        <div class="card-content">
+            <img class="card-img"
+                 src="buget.png"
+                 onerror="this.src='https://placehold.co/800x220/3f6b57/ffffff?text=Buget+—+imagine+indisponibilă'"
+                 alt="Planificare buget">
+            <div class="img-source">Sursa imagine: Pexels.com</div>
+            <div class="caz-real"><strong>Regula 50/30/20</strong> (popularizată de senatoarea americană Elizabeth Warren): <strong>50%</strong> din venit pentru necesități (chirie, mâncare, utilități), <strong>30%</strong> pentru dorințe (distracție, haine, restaurante), <strong>20%</strong> pentru economii și investiții. Aplicații utile: <strong>YNAB</strong> (You Need A Budget), <strong>Money Dashboard</strong>, <strong>Wallet</strong>. Scrie fiecare achiziție timp de 30 de zile — conștientizarea cheltuielilor este primul pas spre control.</div>
+        </div>
+    </div>
+
+    <div class="card expandable-card">
+        <div class="card-header">Cum alegi branduri responsabile — ghid practic <span class="card-toggle">▼</span></div>
+        <div class="card-content">
+            <img class="card-img"
+                 src="secondhand.png"
+                 onerror="this.src='https://placehold.co/800x220/3f6b57/ffffff?text=Branduri+responsabile+—+imagine+indisponibilă'"
+                 alt="Magazin responsabil">
+            <div class="img-source">Sursa imagine: <Pexels class="com"></Pexels></div>
+            <div class="caz-real"><strong>Semne că un brand este responsabil:</strong> Transparență în lanțul de aprovizionare (publică fabricile furnizoare), materiale certificate organic sau reciclat (GOTS, Oeko-Tex, Bluesign), politici de returnare și reparare, prețuri care reflectă costul real al muncii. <strong>Instrumente de verificare:</strong> Good On You (aplicație care notează sustenabilitatea brandurilor), Fashion Revolution Transparency Index, B Corp certification. Cumpăratul second-hand rămâne cea mai sustenabilă opțiune: zero producție nouă, zero emisii din fabricare.</div>
+        </div>
+    </div>
+</div>
+
+<!-- CHESTIONAR -->
+<div id="chestionar" class="section">
+    <h2>Chestionar — Profilul tău de consum</h2>
+    <p>Răspunde la cele 7 întrebări pentru a afla profilul tău de consum. Fiecare răspuns are scor între 0 și 2. Scor total: 0–14.</p>
+
+    <div class="question" data-qid="1">
+        <p>1. Cât de des cumperi lucruri de care nu ai nevoie?</p>
+        <div class="question-options">
+            <div class="option-btn" data-value="0">Rareori</div>
+            <div class="option-btn" data-value="1">Uneori</div>
+            <div class="option-btn" data-value="2">Des</div>
+        </div>
+    </div>
+    <div class="question" data-qid="2">
+        <p>2. Cât de mult te influențează reclamele sau influencerii?</p>
+        <div class="question-options">
+            <div class="option-btn" data-value="0">Deloc / foarte puțin</div>
+            <div class="option-btn" data-value="1">Moderat</div>
+            <div class="option-btn" data-value="2">Foarte mult</div>
+        </div>
+    </div>
+    <div class="question" data-qid="3">
+        <p>3. După ce cumperi ceva, cât durează satisfacția?</p>
+        <div class="question-options">
+            <div class="option-btn" data-value="0">Mult timp</div>
+            <div class="option-btn" data-value="1">Câteva zile</div>
+            <div class="option-btn" data-value="2">Foarte puțin</div>
+        </div>
+    </div>
+    <div class="question" data-qid="4">
+        <p>4. Compari ceea ce ai cu ce au alții?</p>
+        <div class="question-options">
+            <div class="option-btn" data-value="0">Rareori</div>
+            <div class="option-btn" data-value="1">Uneori</div>
+            <div class="option-btn" data-value="2">Des</div>
+        </div>
+    </div>
+    <div class="question" data-qid="5">
+        <p>5. Crezi că lucrurile materiale sunt importante pentru fericire?</p>
+        <div class="question-options">
+            <div class="option-btn" data-value="0">Nu</div>
+            <div class="option-btn" data-value="1">Parțial</div>
+            <div class="option-btn" data-value="2">Da</div>
+        </div>
+    </div>
+    <div class="question" data-qid="6">
+        <p>6. Cum îți faci cumpărăturile de obicei?</p>
+        <div class="question-options">
+            <div class="option-btn" data-value="0">Planificat</div>
+            <div class="option-btn" data-value="1">Uneori impulsiv</div>
+            <div class="option-btn" data-value="2">Mai mult impulsiv</div>
+        </div>
+    </div>
+    <div class="question" data-qid="7">
+        <p>7. Cât de mulțumit ești de viața ta (fără a lua în calcul bunurile materiale)?</p>
+        <div class="question-options">
+            <div class="option-btn" data-value="0">Foarte mulțumit</div>
+            <div class="option-btn" data-value="1">Mediu</div>
+            <div class="option-btn" data-value="2">Puțin mulțumit</div>
+        </div>
+    </div>
+
+    <button id="trimiteBtn">Analizează răspunsurile mele</button>
+    <button id="resetFormBtn" class="reset-btn">Resetează formularul</button>
+    <div id="interpretareContainer" style="display:none; margin-top:30px;"></div>
+</div>
+
+<!-- STATISTICI CHESTIONAR -->
+<div id="statsChestionar" class="section">
+    <h2>Statisticile mele — rezultatele chestionarului</h2>
+    <p>Date agregate de la toți participanții care au completat chestionarul pe acest dispozitiv.</p>
+    <div class="stat-grid">
+        <div class="stat-card"><div class="stat-number" id="totalParticipanti">0</div><div>Total participanți</div></div>
+        <div class="stat-card"><div class="stat-number" id="medieScorGlobal">-</div><div>Scor mediu total</div></div>
+        <div class="stat-card"><div class="stat-number" id="profilVerde">-</div><div>Consum controlat</div></div>
+        <div class="stat-card"><div class="stat-number" id="profilRosu">-</div><div>Consum ridicat</div></div>
+    </div>
+    <div class="chart-container">
+        <div class="chart-title">Distribuția profilurilor de consum</div>
+        <canvas id="distributieProfilChart"></canvas>
+    </div>
+    <div class="chart-container">
+        <div class="chart-title">Corelație: scor consum vs. nemulțumire față de viață</div>
+        <canvas id="corelatieFericireChart"></canvas>
+    </div>
+    <button id="resetAllDataBtn">Reset toate datele</button>
+</div>
+
+<!-- CONCLUZIE -->
+<div id="concluzie" class="section">
+    <h2>Concluzie</h2>
+    <p>Consumerismul modern creează iluzia fericirii prin obiecte, dar livrează satisfacție temporară urmată de un gol persistent. Mecanismele psihologice ale adaptării hedonice, FOMO-ului și comparației sociale sunt exploatate deliberat de platforme precum Shein și Temu pentru a genera cumpărături continue, cu costuri reale suportate de mediu, de muncitori și, în final, chiar de consumatori.</p>
+    <p>Paradoxul Easterlin ne reamintește că bogăția materială colectivă nu produce fericire colectivă. Cercetările în psihologia pozitivă arată că fericirea autentică provine din relații, scop, experiențe și recunoștință — nu din numărul de produse deținute.</p>
+    <div class="card" style="cursor:default">💡 Schimbarea începe cu o singură întrebare înainte de fiecare cumpărătură: <strong>„Am nevoie de asta sau doar mi-l doresc pentru că mi-a fost arătat?"</strong></div>
+    <div class="surse-container">
+        <strong>Surse principale:</strong><br>
+        <a href="https://www.unep.org/" target="_blank">UNEP — Programul Națiunilor Unite pentru Mediu</a><br>
+        <a href="https://yaleclimateconnections.org/2024/09/shein-is-officially-the-biggest-polluter-in-fast-fashion-ai-is-making-things-worse/" target="_blank">Yale Climate Connections — Shein, 2024</a><br>
+        <a href="https://earth.org/fast-fashion-giant-sheins-emissions-balloon-in-2024/" target="_blank">Earth.org — Emisii Shein 2024</a><br>
+        <a href="https://www.greenpeace.org/international/story/82296/the-hidden-cost-of-fast-fashion-shein-temu-zara/" target="_blank">Greenpeace International — Fast Fashion 2024</a><br>
+        <a href="https://carboncredits.com/france-imposes-stricter-regulations-on-fast-fashion-industry-carbon-emission/" target="_blank">CarbonCredits.com — Legea franceză anti-fast-fashion</a><br>
+        <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9096894/" target="_blank">Frontiers in Psychology — Social Media &amp; Consumerism (2022)</a><br>
+        <a href="https://en.wikipedia.org/wiki/Easterlin_paradox" target="_blank">Wikipedia — Paradoxul Easterlin</a><br>
+        <a href="https://www.eea.europa.eu/" target="_blank">Agenția Europeană de Mediu</a>
+    </div>
+</div>
+
+<footer>Atestat — Consumerismul și iluzia fericirii </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
